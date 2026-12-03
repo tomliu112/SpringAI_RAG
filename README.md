@@ -1,1 +1,1 @@
-This is a multi-modules project, see the rag module--Qdrant-RAGDemo
+This is a multi-module project, see the rag module：Qdrant-RAGDemo
