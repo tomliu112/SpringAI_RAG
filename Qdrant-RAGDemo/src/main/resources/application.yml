@@ -1,0 +1,31 @@
+server:
+  port: 8010  # 指定当前服务的端口
+  servlet:
+    encoding:
+      enabled: true # 大模型对话中文乱码处理
+      force: true
+      charset: utf-8
+spring:
+  application:
+    name: springaialibabaragdemo # 微服务名称
+  ai:
+    #    dashscope:
+    #      api-key: ${QWENAPIKEY}     # 大模型三件套指定
+    #      chat:
+    #        options:
+    #          model: qwen3-max  # 指定文本模型
+    #      embedding:
+    #        options:
+    #          model: text-embedding-v4  # 指定向量化模型
+    vectorstore:
+      qdrant:
+        host: localhost
+        port: 6334
+        collection-name: contract_knowledge
+        use-tls: false
+        initialize-schema: false
+        dimensions: 1024
+        content-field-name: doc_content
+        dense-vector-name: dense
+        sparse-vector-name: sparse
+        sparse-model: qdrant/bm25
